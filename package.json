@@ -1,0 +1,10 @@
+{
+  "name": "card-shark",
+  "version": "1.0.0",
+  "description": "Poker and blackjack against computer opponents, in one HTML file.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/poker.test.js && node test/blackjack.test.js"
+  }
+}
